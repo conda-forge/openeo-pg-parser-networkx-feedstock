@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2026.3.3"
+  version: "2026.12.1"
 
 package:
   name: openeo-pg-parser-networkx
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/openeo-pg-parser-networkx/openeo_pg_parser_networkx-${{ version }}.tar.gz
-  sha256: 16ef4c2691c3bdaa7aacbd6d9a519164231888e578813fd7962363baaffa5c17
+  sha256: 34e20e94e1be6c8339b4b2cfd1dc923ba5e2f624ee7619699e72eda4d90508a9
 
 build:
   number: 0
